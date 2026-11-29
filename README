@@ -1,9 +1,11 @@
 # Fresher Career Insights – Data Analysis Project
 
 ## Project Overview
-This project analyses student and fresher career data to understand placement outcomes, job preferences, skills, training needs, salary expectations, and internship experience.
 
-The project uses Python for data analysis and visualization to identify patterns and insights that can support career-readiness planning.
+This project analyses a synthetic dataset of 1,000 fresher/student records to understand placement outcomes, job preferences, skills, training needs, salary expectations, and internship experience.
+The project uses Python, MySQL, SQL, and Power BI for data cleaning, exploratory data analysis, database querying, and interactive dashboard development.
+
+**Data Disclaimer:** This project uses synthetic data created for learning and portfolio purposes. The findings are illustrative and do not represent actual Chennai student survey results or real labour-market statistics.
 
 ## Objectives
 - Analyse student placement outcomes.
@@ -15,9 +17,13 @@ The project uses Python for data analysis and visualization to identify patterns
 - Understand the relationship between internship experience and placement outcomes.
 
 ## Tools & Technologies
+
 - Python
 - Pandas
 - Matplotlib
+- MySQL
+- SQL
+- Power BI
 - VS Code
 - CSV Dataset
 
@@ -38,6 +44,45 @@ This project contains 46 Python analysis steps, including:
 - Training requirement analysis
 - Skill gap analysis
 - Final career insights dashboard
+
+## SQL Analysis
+MySQL was used to store the cleaned dataset and perform SQL-based analysis.
+Analyses included:
+
+- Placement rate by degree stream and CGPA
+- Placement by internship experience
+- Placement by job readiness
+- Placement by preferred sector and job role
+- Placement by work mode and graduation year
+- Salary expectations by job role
+- Training requirements and placement outcomes
+
+**Database:** `student_career_analytics`
+
+**Table:** `student_survey`
+
+## Power BI Dashboard
+
+An interactive Power BI dashboard was developed to present student placement trends and career insights.
+
+### Dashboard Visuals
+1. Total Students
+2. Placed Students
+3. Placement Rate
+4. Average Expected Salary
+5. Placement Status Distribution
+6. Placement by Degree Stream
+7. CGPA vs Placement Status
+8. Internship Experience vs Placement
+9. Job Readiness vs Placement
+10. Placement by Preferred Job Role
+
+### Dashboard Files
+- `Fresher_Career_Insights_Dashboard.pbix`
+
+### Dashboard Preview
+
+![Power BI Dashboard](screenshot(15).png)
 
 ## Key Findings
 
